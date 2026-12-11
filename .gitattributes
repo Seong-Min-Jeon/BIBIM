@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Kept byte for byte as produced (UTF-8 with BOM, CRLF between records, LF inside texts).
+pooling/ru_ocr/russian_memes_ocr.csv -text

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "blockReadsOutsideWorkingDirectories": true,
+    "allow": [
+      "Read(./pooling_v4_lang/**)",
+      "Write(./pooling_v4_lang/labels/**)",
+      "Edit(./pooling_v4_lang/labels/**)",
+      "PowerShell(python -I pooling_v4_lang/judge/tools/jt.py *)"
+    ],
+    "deny": [
+      "Edit(./pooling_v4_lang/labels/*/parts/**)",
+      "Write(./pooling_v4_lang/labels/*/parts/**)",
+      "WebFetch",
+      "WebSearch",
+      "Agent"
+    ]
+  }
+}

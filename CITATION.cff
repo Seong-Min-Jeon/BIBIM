@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this collection, please cite it as below."
+type: dataset
+title: "BIBIM: A Test Collection for Cross-Cultural Meme Retrieval by Message and Intent"
+version: "1.0"
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/Seong-Min-Jeon/BIBIM"
+authors:
+  # Co-first authors with equal contribution. The author list will be completed with the accompanying paper.
+  - family-names: "Hong"
+    given-names: "GeonWoo"
+  - family-names: "Jeon"
+    given-names: "Seongmin"
+keywords:
+  - cross-cultural retrieval
+  - memes
+  - test collection
+  - multimodal retrieval
+  - LLM relevance judgments
