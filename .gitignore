@@ -1,0 +1,26 @@
+# 데이터는 올리지 않는다 (이미지, 풀 CSV, 임베딩, 판정 결과)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.jfif
+*.csv
+*.npz
+*.npy
+*.jsonl
+*.zip
+queries/
+candidates/
+labels/
+converted/
+__pycache__/
+*.pyc
+# 예외: 재현에 필요한 눈 확인 결정과 사람 판정 표본 선택 기록 (ID와 사유만, 이미지 없음)
+!pooling/manual/*.csv
+!human_eval/*.csv
+# Release: the collection files in data/ (identifiers, labels, rationales; no images or meme texts)
+!data/**/*.csv
+!data/**/*.jsonl
+# Release: the automatic OCR texts of the Russian memes, whose dataset has no text
+!pooling/ru_ocr/*.csv

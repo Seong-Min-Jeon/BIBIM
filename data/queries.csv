@@ -1,0 +1,281 @@
+query_id,intent,sampling_round,source_dataset,source_file
+EN_meme_submissions_1163796,Sarcasm or Irony,9,MemeMatch (Reddit),meme_submissions_1163796.jpg
+EN_meme_submissions_1163846,Political Satire,1,MemeMatch (Reddit),meme_submissions_1163846.jpg
+EN_meme_submissions_1164061,Product or Brand Promotion,5,MemeMatch (Reddit),meme_submissions_1164061.jpg
+EN_meme_submissions_1166270,Before and After Transformation,10,MemeMatch (Reddit),meme_submissions_1166270.jpg
+EN_meme_submissions_1166590,Punchline or Joke,7,MemeMatch (Reddit),meme_submissions_1166590.jpg
+EN_meme_submissions_1166903,Current Events or Pop Culture,7,MemeMatch (Reddit),meme_submissions_1166903.jpg
+EN_meme_submissions_1167533,Punchline or Joke,3,MemeMatch (Reddit),meme_submissions_1167533.jpg
+EN_meme_submissions_1167807,Trolling or Baiting,9,MemeMatch (Reddit),meme_submissions_1167807.jpg
+EN_meme_submissions_1169469,Emotional Frustration,2,MemeMatch (Reddit),meme_submissions_1169469.jpg
+EN_meme_submissions_1169596,Self-Deprecation,4,MemeMatch (Reddit),meme_submissions_1169596.jpg
+EN_meme_submissions_1173044,Product or Brand Promotion,2,MemeMatch (Reddit),meme_submissions_1173044.jpg
+EN_meme_submissions_1173063,Hyperbole or Exaggeration,8,MemeMatch (Reddit),meme_submissions_1173063.jpg
+EN_meme_submissions_1174041,Political Satire,6,MemeMatch (Reddit),meme_submissions_1174041.jpg
+EN_meme_submissions_1176446,Emotional Frustration,9,MemeMatch (Reddit),meme_submissions_1176446.jpg
+EN_meme_submissions_1176483,Wordplay or Pun,10,MemeMatch (Reddit),meme_submissions_1176483.jpg
+EN_meme_submissions_1177131,Anxiety or Stress,1,MemeMatch (Reddit),meme_submissions_1177131.jpg
+EN_meme_submissions_1179022,Absurd or Random Humor,5,MemeMatch (Reddit),meme_submissions_1179022.jpg
+EN_meme_submissions_1179432,Punchline or Joke,8,MemeMatch (Reddit),meme_submissions_1179432.jpg
+EN_meme_submissions_1181653,Emotional Frustration,10,MemeMatch (Reddit),meme_submissions_1181653.jpg
+EN_meme_submissions_1181996,Common Life Experience,5,MemeMatch (Reddit),meme_submissions_1181996.jpg
+EN_meme_submissions_1182044,Relationship Commentary,5,MemeMatch (Reddit),meme_submissions_1182044.jpg
+EN_meme_submissions_1182754,Confusion or Disbelief,7,MemeMatch (Reddit),meme_submissions_1182754.jpg
+EN_meme_submissions_1184050,Comparison or Contrast,3,MemeMatch (Reddit),meme_submissions_1184050.jpg
+EN_meme_submissions_1184963,Social Commentary,1,MemeMatch (Reddit),meme_submissions_1184963.jpg
+EN_meme_submissions_1185616,Reaction or Reply Meme,6,MemeMatch (Reddit),meme_submissions_1185616.jpg
+EN_meme_submissions_1187754,Parody or Spoof,3,MemeMatch (Reddit),meme_submissions_1187754.jpg
+EN_meme_submissions_1188866,Sarcasm or Irony,8,MemeMatch (Reddit),meme_submissions_1188866.jpg
+EN_meme_submissions_1190789,Self-Deprecation,5,MemeMatch (Reddit),meme_submissions_1190789.jpg
+EN_meme_submissions_1191906,Before and After Transformation,2,MemeMatch (Reddit),meme_submissions_1191906.jpg
+EN_meme_submissions_1192733,Celebrity Mockery,10,MemeMatch (Reddit),meme_submissions_1192733.jpg
+EN_meme_submissions_1192948,Reaction or Reply Meme,1,MemeMatch (Reddit),meme_submissions_1192948.jpg
+EN_meme_submissions_1197668,Holiday or Event Participation,10,MemeMatch (Reddit),meme_submissions_1197668.jpg
+EN_meme_submissions_1201148,Reaction or Reply Meme,3,MemeMatch (Reddit),meme_submissions_1201148.jpg
+EN_meme_submissions_1201432,Social Commentary,10,MemeMatch (Reddit),meme_submissions_1201432.jpg
+EN_meme_submissions_1201779,Holiday or Event Participation,3,MemeMatch (Reddit),meme_submissions_1201779.jpg
+EN_meme_submissions_1202437,Absurd or Random Humor,1,MemeMatch (Reddit),meme_submissions_1202437.jpg
+EN_meme_submissions_1202512,Political Satire,4,MemeMatch (Reddit),meme_submissions_1202512.jpg
+EN_meme_submissions_1203298,Existential or Ethical Reflection,5,MemeMatch (Reddit),meme_submissions_1203298.jpg
+EN_meme_submissions_1204574,Social Commentary,6,MemeMatch (Reddit),meme_submissions_1204574.jpg
+EN_meme_submissions_1206821,Media or Brand Critique,7,MemeMatch (Reddit),meme_submissions_1206821.jpg
+EN_meme_submissions_1207508,Work or School Frustration,4,MemeMatch (Reddit),meme_submissions_1207508.jpg
+EN_meme_submissions_1209944,Sarcasm or Irony,5,MemeMatch (Reddit),meme_submissions_1209944.jpg
+EN_meme_submissions_1212915,Product or Brand Promotion,1,MemeMatch (Reddit),meme_submissions_1212915.jpg
+EN_meme_submissions_1212987,Common Life Experience,7,MemeMatch (Reddit),meme_submissions_1212987.jpg
+EN_meme_submissions_1213221,Self-Deprecation,3,MemeMatch (Reddit),meme_submissions_1213221.jpg
+EN_meme_submissions_1213548,Sadness or Disappointment,1,MemeMatch (Reddit),meme_submissions_1213548.jpg
+EN_meme_submissions_1214470,Joy or Excitement,8,MemeMatch (Reddit),meme_submissions_1214470.jpg
+EN_meme_submissions_1214581,Sarcasm or Irony,1,MemeMatch (Reddit),meme_submissions_1214581.jpg
+EN_meme_submissions_1215255,Sadness or Disappointment,7,MemeMatch (Reddit),meme_submissions_1215255.jpg
+EN_meme_submissions_1220710,Existential or Ethical Reflection,8,MemeMatch (Reddit),meme_submissions_1220710.jpg
+EN_meme_submissions_1220771,Current Events or Pop Culture,2,MemeMatch (Reddit),meme_submissions_1220771.jpg
+EN_meme_submissions_1223091,Absurd or Random Humor,3,MemeMatch (Reddit),meme_submissions_1223091.jpg
+EN_meme_submissions_1223970,Comparison or Contrast,10,MemeMatch (Reddit),meme_submissions_1223970.jpg
+EN_meme_submissions_1224964,Sadness or Disappointment,4,MemeMatch (Reddit),meme_submissions_1224964.jpg
+EN_meme_submissions_1224982,Punchline or Joke,6,MemeMatch (Reddit),meme_submissions_1224982.jpg
+EN_meme_submissions_1225179,Wordplay or Pun,8,MemeMatch (Reddit),meme_submissions_1225179.jpg
+EN_meme_submissions_1234227,Trolling or Baiting,7,MemeMatch (Reddit),meme_submissions_1234227.jpg
+EN_meme_submissions_1234892,Media or Brand Critique,2,MemeMatch (Reddit),meme_submissions_1234892.jpg
+EN_meme_submissions_1234970,Work or School Frustration,6,MemeMatch (Reddit),meme_submissions_1234970.jpg
+EN_meme_submissions_1235833,Common Life Experience,1,MemeMatch (Reddit),meme_submissions_1235833.jpg
+EN_meme_submissions_1237746,Relationship Commentary,8,MemeMatch (Reddit),meme_submissions_1237746.jpg
+EN_meme_submissions_1237880,Anxiety or Stress,7,MemeMatch (Reddit),meme_submissions_1237880.jpg
+EN_meme_submissions_1242035,Before and After Transformation,7,MemeMatch (Reddit),meme_submissions_1242035.jpg
+EN_meme_submissions_1242966,Joy or Excitement,6,MemeMatch (Reddit),meme_submissions_1242966.jpg
+EN_meme_submissions_1243482,Comparison or Contrast,9,MemeMatch (Reddit),meme_submissions_1243482.jpg
+EN_meme_submissions_1245901,Political Satire,8,MemeMatch (Reddit),meme_submissions_1245901.jpg
+EN_meme_submissions_1246641,Celebrity Mockery,6,MemeMatch (Reddit),meme_submissions_1246641.jpg
+EN_meme_submissions_1246738,Sarcasm or Irony,3,MemeMatch (Reddit),meme_submissions_1246738.jpg
+EN_meme_submissions_1249669,Work or School Frustration,10,MemeMatch (Reddit),meme_submissions_1249669.jpg
+EN_meme_submissions_1251957,Confusion or Disbelief,2,MemeMatch (Reddit),meme_submissions_1251957.jpg
+EN_meme_submissions_1253863,Holiday or Event Participation,7,MemeMatch (Reddit),meme_submissions_1253863.jpg
+EN_meme_submissions_1254437,Self-Deprecation,10,MemeMatch (Reddit),meme_submissions_1254437.jpg
+EN_meme_submissions_1254891,Common Life Experience,4,MemeMatch (Reddit),meme_submissions_1254891.jpg
+EN_meme_submissions_1256035,Product or Brand Promotion,6,MemeMatch (Reddit),meme_submissions_1256035.jpg
+EN_meme_submissions_1256521,Punchline or Joke,4,MemeMatch (Reddit),meme_submissions_1256521.jpg
+EN_meme_submissions_1256762,Current Events or Pop Culture,3,MemeMatch (Reddit),meme_submissions_1256762.jpg
+EN_meme_submissions_1259745,Product or Brand Promotion,4,MemeMatch (Reddit),meme_submissions_1259745.jpg
+EN_meme_submissions_1261016,Hyperbole or Exaggeration,7,MemeMatch (Reddit),meme_submissions_1261016.jpg
+EN_meme_submissions_1263654,Common Life Experience,2,MemeMatch (Reddit),meme_submissions_1263654.jpg
+EN_meme_submissions_1264062,Political Satire,3,MemeMatch (Reddit),meme_submissions_1264062.jpg
+EN_meme_submissions_1265657,Social Commentary,5,MemeMatch (Reddit),meme_submissions_1265657.jpg
+EN_meme_submissions_1267387,Trolling or Baiting,10,MemeMatch (Reddit),meme_submissions_1267387.jpg
+EN_meme_submissions_1269594,Comparison or Contrast,1,MemeMatch (Reddit),meme_submissions_1269594.jpg
+EN_meme_submissions_1271026,Relationship Commentary,4,MemeMatch (Reddit),meme_submissions_1271026.jpg
+EN_meme_submissions_1271392,Celebrity Mockery,2,MemeMatch (Reddit),meme_submissions_1271392.jpg
+EN_meme_submissions_1273599,Current Events or Pop Culture,8,MemeMatch (Reddit),meme_submissions_1273599.jpg
+EN_meme_submissions_1274013,Common Life Experience,9,MemeMatch (Reddit),meme_submissions_1274013.jpg
+EN_meme_submissions_1275118,Media or Brand Critique,3,MemeMatch (Reddit),meme_submissions_1275118.jpg
+EN_meme_submissions_1275644,Product or Brand Promotion,3,MemeMatch (Reddit),meme_submissions_1275644.jpg
+EN_meme_submissions_1277735,Holiday or Event Participation,1,MemeMatch (Reddit),meme_submissions_1277735.jpg
+EN_meme_submissions_1277980,Absurd or Random Humor,10,MemeMatch (Reddit),meme_submissions_1277980.jpg
+EN_meme_submissions_1278757,Sadness or Disappointment,5,MemeMatch (Reddit),meme_submissions_1278757.jpg
+EN_meme_submissions_1278877,Relationship Commentary,10,MemeMatch (Reddit),meme_submissions_1278877.jpg
+EN_meme_submissions_1279368,Reaction or Reply Meme,8,MemeMatch (Reddit),meme_submissions_1279368.jpg
+EN_meme_submissions_1280908,Social Commentary,4,MemeMatch (Reddit),meme_submissions_1280908.jpg
+EN_meme_submissions_1281011,Relationship Commentary,6,MemeMatch (Reddit),meme_submissions_1281011.jpg
+EN_meme_submissions_1283411,Comparison or Contrast,4,MemeMatch (Reddit),meme_submissions_1283411.jpg
+EN_meme_submissions_1283847,Existential or Ethical Reflection,10,MemeMatch (Reddit),meme_submissions_1283847.jpg
+EN_meme_submissions_1284314,Hyperbole or Exaggeration,2,MemeMatch (Reddit),meme_submissions_1284314.jpg
+EN_meme_submissions_1284441,Punchline or Joke,10,MemeMatch (Reddit),meme_submissions_1284441.jpg
+EN_meme_submissions_1284934,Self-Deprecation,8,MemeMatch (Reddit),meme_submissions_1284934.jpg
+EN_meme_submissions_1286181,Before and After Transformation,3,MemeMatch (Reddit),meme_submissions_1286181.jpg
+EN_meme_submissions_1286203,Popular Meme Format,8,MemeMatch (Reddit),meme_submissions_1286203.jpg
+EN_meme_submissions_1292586,Emotional Frustration,3,MemeMatch (Reddit),meme_submissions_1292586.jpg
+EN_meme_submissions_1293163,Anxiety or Stress,10,MemeMatch (Reddit),meme_submissions_1293163.jpg
+EN_meme_submissions_1293269,Sadness or Disappointment,10,MemeMatch (Reddit),meme_submissions_1293269.jpg
+EN_meme_submissions_1296179,Popular Meme Format,7,MemeMatch (Reddit),meme_submissions_1296179.jpg
+EN_meme_submissions_1296196,Before and After Transformation,5,MemeMatch (Reddit),meme_submissions_1296196.jpg
+EN_meme_submissions_1297516,Wordplay or Pun,6,MemeMatch (Reddit),meme_submissions_1297516.jpg
+EN_meme_submissions_1297911,Sadness or Disappointment,2,MemeMatch (Reddit),meme_submissions_1297911.jpg
+EN_meme_submissions_1299180,Comparison or Contrast,8,MemeMatch (Reddit),meme_submissions_1299180.jpg
+EN_meme_submissions_1299441,Confusion or Disbelief,10,MemeMatch (Reddit),meme_submissions_1299441.jpg
+EN_meme_submissions_1300306,Social Commentary,2,MemeMatch (Reddit),meme_submissions_1300306.jpg
+EN_meme_submissions_1300985,Absurd or Random Humor,4,MemeMatch (Reddit),meme_submissions_1300985.jpg
+EN_meme_submissions_1301443,Popular Meme Format,3,MemeMatch (Reddit),meme_submissions_1301443.jpg
+EN_meme_submissions_1302881,Current Events or Pop Culture,9,MemeMatch (Reddit),meme_submissions_1302881.jpg
+EN_meme_submissions_1303389,Common Life Experience,3,MemeMatch (Reddit),meme_submissions_1303389.jpg
+EN_meme_submissions_1304503,Trolling or Baiting,8,MemeMatch (Reddit),meme_submissions_1304503.jpg
+EN_meme_submissions_1305378,Relationship Commentary,3,MemeMatch (Reddit),meme_submissions_1305378.jpg
+EN_meme_submissions_1305571,Political Satire,2,MemeMatch (Reddit),meme_submissions_1305571.jpg
+EN_meme_submissions_1305903,Reaction or Reply Meme,2,MemeMatch (Reddit),meme_submissions_1305903.jpg
+EN_meme_submissions_1308631,Trolling or Baiting,6,MemeMatch (Reddit),meme_submissions_1308631.jpg
+EN_meme_submissions_1308847,Trolling or Baiting,5,MemeMatch (Reddit),meme_submissions_1308847.jpg
+EN_meme_submissions_1311025,Emotional Frustration,1,MemeMatch (Reddit),meme_submissions_1311025.jpg
+EN_meme_submissions_1312570,Reaction or Reply Meme,9,MemeMatch (Reddit),meme_submissions_1312570.jpg
+EN_meme_submissions_1315927,Anxiety or Stress,6,MemeMatch (Reddit),meme_submissions_1315927.jpg
+EN_meme_submissions_1316611,Hyperbole or Exaggeration,3,MemeMatch (Reddit),meme_submissions_1316611.jpg
+EN_meme_submissions_1317518,Parody or Spoof,4,MemeMatch (Reddit),meme_submissions_1317518.jpg
+EN_meme_submissions_1319378,Celebrity Mockery,5,MemeMatch (Reddit),meme_submissions_1319378.jpg
+EN_meme_submissions_1322318,Media or Brand Critique,8,MemeMatch (Reddit),meme_submissions_1322318.jpg
+EN_meme_submissions_1326097,Wordplay or Pun,3,MemeMatch (Reddit),meme_submissions_1326097.jpg
+EN_meme_submissions_1326245,Wordplay or Pun,5,MemeMatch (Reddit),meme_submissions_1326245.jpg
+EN_meme_submissions_1326347,Trolling or Baiting,1,MemeMatch (Reddit),meme_submissions_1326347.jpg
+EN_meme_submissions_1328430,Joy or Excitement,10,MemeMatch (Reddit),meme_submissions_1328430.jpg
+EN_meme_submissions_1328918,Political Satire,5,MemeMatch (Reddit),meme_submissions_1328918.jpg
+EN_meme_submissions_1333695,Confusion or Disbelief,9,MemeMatch (Reddit),meme_submissions_1333695.jpg
+EN_meme_submissions_1334080,Comparison or Contrast,5,MemeMatch (Reddit),meme_submissions_1334080.jpg
+EN_meme_submissions_1335494,Celebrity Mockery,4,MemeMatch (Reddit),meme_submissions_1335494.jpg
+EN_meme_submissions_1335735,Punchline or Joke,9,MemeMatch (Reddit),meme_submissions_1335735.jpg
+EN_meme_submissions_1335984,Current Events or Pop Culture,6,MemeMatch (Reddit),meme_submissions_1335984.jpg
+EN_meme_submissions_1336759,Holiday or Event Participation,5,MemeMatch (Reddit),meme_submissions_1336759.jpg
+EN_meme_submissions_1337703,Holiday or Event Participation,6,MemeMatch (Reddit),meme_submissions_1337703.jpg
+EN_meme_submissions_1339699,Social Commentary,8,MemeMatch (Reddit),meme_submissions_1339699.jpg
+EN_meme_submissions_1341240,Joy or Excitement,1,MemeMatch (Reddit),meme_submissions_1341240.jpg
+EN_meme_submissions_1341266,Anxiety or Stress,4,MemeMatch (Reddit),meme_submissions_1341266.jpg
+EN_meme_submissions_1341352,Self-Deprecation,6,MemeMatch (Reddit),meme_submissions_1341352.jpg
+EN_meme_submissions_1341614,Anxiety or Stress,2,MemeMatch (Reddit),meme_submissions_1341614.jpg
+EN_meme_submissions_1341746,Comparison or Contrast,2,MemeMatch (Reddit),meme_submissions_1341746.jpg
+EN_meme_submissions_1342457,Self-Deprecation,2,MemeMatch (Reddit),meme_submissions_1342457.jpg
+EN_meme_submissions_1344073,Media or Brand Critique,6,MemeMatch (Reddit),meme_submissions_1344073.jpg
+EN_meme_submissions_1344645,Existential or Ethical Reflection,1,MemeMatch (Reddit),meme_submissions_1344645.jpg
+EN_meme_submissions_1346563,Punchline or Joke,5,MemeMatch (Reddit),meme_submissions_1346563.jpg
+EN_meme_submissions_1346667,Parody or Spoof,8,MemeMatch (Reddit),meme_submissions_1346667.jpg
+EN_meme_submissions_1347635,Hyperbole or Exaggeration,6,MemeMatch (Reddit),meme_submissions_1347635.jpg
+EN_meme_submissions_1349489,Absurd or Random Humor,8,MemeMatch (Reddit),meme_submissions_1349489.jpg
+EN_meme_submissions_1350183,Confusion or Disbelief,4,MemeMatch (Reddit),meme_submissions_1350183.jpg
+EN_meme_submissions_1352198,Before and After Transformation,4,MemeMatch (Reddit),meme_submissions_1352198.jpg
+EN_meme_submissions_1352996,Existential or Ethical Reflection,7,MemeMatch (Reddit),meme_submissions_1352996.jpg
+EN_meme_submissions_1356028,Common Life Experience,10,MemeMatch (Reddit),meme_submissions_1356028.jpg
+EN_meme_submissions_1362577,Anxiety or Stress,9,MemeMatch (Reddit),meme_submissions_1362577.jpg
+EN_meme_submissions_1364008,Current Events or Pop Culture,10,MemeMatch (Reddit),meme_submissions_1364008.jpg
+EN_meme_submissions_1366165,Work or School Frustration,1,MemeMatch (Reddit),meme_submissions_1366165.jpg
+EN_meme_submissions_1368119,Celebrity Mockery,3,MemeMatch (Reddit),meme_submissions_1368119.jpg
+EN_meme_submissions_1371768,Self-Deprecation,1,MemeMatch (Reddit),meme_submissions_1371768.jpg
+EN_meme_submissions_1372814,Hyperbole or Exaggeration,10,MemeMatch (Reddit),meme_submissions_1372814.jpg
+EN_meme_submissions_1376399,Popular Meme Format,4,MemeMatch (Reddit),meme_submissions_1376399.jpg
+EN_meme_submissions_1376432,Relationship Commentary,9,MemeMatch (Reddit),meme_submissions_1376432.jpg
+EN_meme_submissions_1377656,Relationship Commentary,1,MemeMatch (Reddit),meme_submissions_1377656.jpg
+EN_meme_submissions_1378755,Existential or Ethical Reflection,3,MemeMatch (Reddit),meme_submissions_1378755.jpg
+EN_meme_submissions_1378953,Reaction or Reply Meme,5,MemeMatch (Reddit),meme_submissions_1378953.jpg
+EN_meme_submissions_1380568,Political Satire,10,MemeMatch (Reddit),meme_submissions_1380568.jpg
+EN_meme_submissions_1382212,Existential or Ethical Reflection,4,MemeMatch (Reddit),meme_submissions_1382212.jpg
+EN_meme_submissions_1383113,Product or Brand Promotion,8,MemeMatch (Reddit),meme_submissions_1383113.jpg
+EN_meme_submissions_1384105,Parody or Spoof,10,MemeMatch (Reddit),meme_submissions_1384105.jpg
+EN_meme_submissions_1386643,Wordplay or Pun,9,MemeMatch (Reddit),meme_submissions_1386643.jpg
+EN_meme_submissions_1388431,Media or Brand Critique,9,MemeMatch (Reddit),meme_submissions_1388431.jpg
+EN_meme_submissions_1390564,Celebrity Mockery,8,MemeMatch (Reddit),meme_submissions_1390564.jpg
+EN_meme_submissions_1391305,Current Events or Pop Culture,4,MemeMatch (Reddit),meme_submissions_1391305.jpg
+EN_meme_submissions_1392783,Before and After Transformation,1,MemeMatch (Reddit),meme_submissions_1392783.jpg
+EN_meme_submissions_1393048,Absurd or Random Humor,9,MemeMatch (Reddit),meme_submissions_1393048.jpg
+EN_meme_submissions_1396720,Reaction or Reply Meme,4,MemeMatch (Reddit),meme_submissions_1396720.jpg
+EN_meme_submissions_1396736,Popular Meme Format,10,MemeMatch (Reddit),meme_submissions_1396736.jpg
+EN_meme_submissions_1398348,Media or Brand Critique,10,MemeMatch (Reddit),meme_submissions_1398348.jpg
+EN_meme_submissions_1399707,Sarcasm or Irony,10,MemeMatch (Reddit),meme_submissions_1399707.jpg
+EN_meme_submissions_1400226,Media or Brand Critique,1,MemeMatch (Reddit),meme_submissions_1400226.jpg
+EN_meme_submissions_1400254,Celebrity Mockery,1,MemeMatch (Reddit),meme_submissions_1400254.jpg
+EN_meme_submissions_1401679,Holiday or Event Participation,2,MemeMatch (Reddit),meme_submissions_1401679.jpg
+EN_meme_submissions_1404697,Punchline or Joke,1,MemeMatch (Reddit),meme_submissions_1404697.jpg
+EN_meme_submissions_1405686,Comparison or Contrast,6,MemeMatch (Reddit),meme_submissions_1405686.jpg
+EN_meme_submissions_1406327,Parody or Spoof,1,MemeMatch (Reddit),meme_submissions_1406327.jpg
+EN_meme_submissions_1408668,Reaction or Reply Meme,7,MemeMatch (Reddit),meme_submissions_1408668.jpg
+EN_meme_submissions_1409715,Sarcasm or Irony,6,MemeMatch (Reddit),meme_submissions_1409715.jpg
+EN_meme_submissions_1412736,Product or Brand Promotion,10,MemeMatch (Reddit),meme_submissions_1412736.jpg
+EN_meme_submissions_1415862,Relationship Commentary,2,MemeMatch (Reddit),meme_submissions_1415862.jpg
+EN_meme_submissions_1420288,Hyperbole or Exaggeration,9,MemeMatch (Reddit),meme_submissions_1420288.jpg
+EN_meme_submissions_1421070,Parody or Spoof,7,MemeMatch (Reddit),meme_submissions_1421070.jpg
+EN_meme_submissions_1424159,Hyperbole or Exaggeration,4,MemeMatch (Reddit),meme_submissions_1424159.jpg
+EN_meme_submissions_1425560,Popular Meme Format,2,MemeMatch (Reddit),meme_submissions_1425560.jpg
+EN_meme_submissions_1429251,Anxiety or Stress,3,MemeMatch (Reddit),meme_submissions_1429251.jpg
+EN_meme_submissions_1431352,Confusion or Disbelief,5,MemeMatch (Reddit),meme_submissions_1431352.jpg
+EN_meme_submissions_1431823,Work or School Frustration,5,MemeMatch (Reddit),meme_submissions_1431823.jpg
+EN_meme_submissions_1432692,Parody or Spoof,2,MemeMatch (Reddit),meme_submissions_1432692.jpg
+EN_meme_submissions_1434227,Work or School Frustration,8,MemeMatch (Reddit),meme_submissions_1434227.jpg
+EN_meme_submissions_1435447,Anxiety or Stress,5,MemeMatch (Reddit),meme_submissions_1435447.jpg
+EN_meme_submissions_1441476,Social Commentary,3,MemeMatch (Reddit),meme_submissions_1441476.jpg
+EN_meme_submissions_1443194,Emotional Frustration,7,MemeMatch (Reddit),meme_submissions_1443194.jpg
+EN_meme_submissions_1446176,Comparison or Contrast,7,MemeMatch (Reddit),meme_submissions_1446176.jpg
+EN_meme_submissions_1446770,Work or School Frustration,3,MemeMatch (Reddit),meme_submissions_1446770.jpg
+EN_meme_submissions_1449429,Emotional Frustration,6,MemeMatch (Reddit),meme_submissions_1449429.jpg
+EN_meme_submissions_1451165,Sarcasm or Irony,2,MemeMatch (Reddit),meme_submissions_1451165.jpg
+EN_meme_submissions_1453865,Punchline or Joke,2,MemeMatch (Reddit),meme_submissions_1453865.jpg
+EN_meme_submissions_1453995,Existential or Ethical Reflection,9,MemeMatch (Reddit),meme_submissions_1453995.jpg
+EN_meme_submissions_1455060,Sadness or Disappointment,3,MemeMatch (Reddit),meme_submissions_1455060.jpg
+EN_meme_submissions_1456427,Sarcasm or Irony,7,MemeMatch (Reddit),meme_submissions_1456427.jpg
+EN_meme_submissions_1459473,Work or School Frustration,2,MemeMatch (Reddit),meme_submissions_1459473.jpg
+EN_meme_submissions_1459646,Joy or Excitement,2,MemeMatch (Reddit),meme_submissions_1459646.jpg
+EN_meme_submissions_1460139,Joy or Excitement,5,MemeMatch (Reddit),meme_submissions_1460139.jpg
+EN_meme_submissions_1461324,Wordplay or Pun,4,MemeMatch (Reddit),meme_submissions_1461324.jpg
+EN_meme_submissions_1462247,Trolling or Baiting,3,MemeMatch (Reddit),meme_submissions_1462247.jpg
+EN_meme_submissions_1462595,Social Commentary,7,MemeMatch (Reddit),meme_submissions_1462595.jpg
+EN_meme_submissions_1463114,Emotional Frustration,4,MemeMatch (Reddit),meme_submissions_1463114.jpg
+EN_meme_submissions_1463573,Common Life Experience,6,MemeMatch (Reddit),meme_submissions_1463573.jpg
+EN_meme_submissions_1465478,Work or School Frustration,7,MemeMatch (Reddit),meme_submissions_1465478.jpg
+EN_meme_submissions_1466075,Wordplay or Pun,1,MemeMatch (Reddit),meme_submissions_1466075.jpg
+EN_meme_submissions_1466515,Parody or Spoof,9,MemeMatch (Reddit),meme_submissions_1466515.jpg
+EN_meme_submissions_1467045,Product or Brand Promotion,9,MemeMatch (Reddit),meme_submissions_1467045.jpg
+EN_meme_submissions_1467433,Holiday or Event Participation,8,MemeMatch (Reddit),meme_submissions_1467433.jpg
+EN_meme_submissions_1470457,Parody or Spoof,6,MemeMatch (Reddit),meme_submissions_1470457.jpg
+EN_meme_submissions_1470662,Current Events or Pop Culture,1,MemeMatch (Reddit),meme_submissions_1470662.jpg
+EN_meme_submissions_1470868,Product or Brand Promotion,7,MemeMatch (Reddit),meme_submissions_1470868.jpg
+EN_meme_submissions_1470980,Existential or Ethical Reflection,6,MemeMatch (Reddit),meme_submissions_1470980.jpg
+EN_meme_submissions_1472177,Media or Brand Critique,4,MemeMatch (Reddit),meme_submissions_1472177.jpg
+EN_meme_submissions_1474542,Anxiety or Stress,8,MemeMatch (Reddit),meme_submissions_1474542.jpg
+EN_meme_submissions_1475693,Confusion or Disbelief,1,MemeMatch (Reddit),meme_submissions_1475693.jpg
+EN_meme_submissions_1476861,Sadness or Disappointment,6,MemeMatch (Reddit),meme_submissions_1476861.jpg
+EN_meme_submissions_1482882,Parody or Spoof,5,MemeMatch (Reddit),meme_submissions_1482882.jpg
+EN_meme_submissions_1482910,Social Commentary,9,MemeMatch (Reddit),meme_submissions_1482910.jpg
+EN_meme_submissions_1484582,Wordplay or Pun,7,MemeMatch (Reddit),meme_submissions_1484582.jpg
+EN_meme_submissions_1485060,Sarcasm or Irony,4,MemeMatch (Reddit),meme_submissions_1485060.jpg
+EN_meme_submissions_1487213,Joy or Excitement,7,MemeMatch (Reddit),meme_submissions_1487213.jpg
+EN_meme_submissions_1489439,Joy or Excitement,9,MemeMatch (Reddit),meme_submissions_1489439.jpg
+EN_meme_submissions_1490566,Celebrity Mockery,9,MemeMatch (Reddit),meme_submissions_1490566.jpg
+EN_meme_submissions_1491135,Trolling or Baiting,4,MemeMatch (Reddit),meme_submissions_1491135.jpg
+EN_meme_submissions_1491309,Popular Meme Format,5,MemeMatch (Reddit),meme_submissions_1491309.jpg
+EN_meme_submissions_1493332,Hyperbole or Exaggeration,1,MemeMatch (Reddit),meme_submissions_1493332.jpg
+EN_meme_submissions_1495383,Holiday or Event Participation,4,MemeMatch (Reddit),meme_submissions_1495383.jpg
+EN_meme_submissions_1495428,Relationship Commentary,7,MemeMatch (Reddit),meme_submissions_1495428.jpg
+EN_meme_submissions_1497209,Media or Brand Critique,5,MemeMatch (Reddit),meme_submissions_1497209.jpg
+EN_meme_submissions_1498835,Confusion or Disbelief,6,MemeMatch (Reddit),meme_submissions_1498835.jpg
+EN_meme_submissions_1499038,Joy or Excitement,3,MemeMatch (Reddit),meme_submissions_1499038.jpg
+EN_meme_submissions_1499852,Emotional Frustration,5,MemeMatch (Reddit),meme_submissions_1499852.jpg
+EN_meme_submissions_1500021,Joy or Excitement,4,MemeMatch (Reddit),meme_submissions_1500021.jpg
+EN_meme_submissions_1501972,Confusion or Disbelief,3,MemeMatch (Reddit),meme_submissions_1501972.jpg
+EN_meme_submissions_1501997,Popular Meme Format,6,MemeMatch (Reddit),meme_submissions_1501997.jpg
+EN_meme_submissions_1503055,Existential or Ethical Reflection,2,MemeMatch (Reddit),meme_submissions_1503055.jpg
+EN_meme_submissions_1504041,Popular Meme Format,9,MemeMatch (Reddit),meme_submissions_1504041.jpg
+EN_meme_submissions_1504614,Hyperbole or Exaggeration,5,MemeMatch (Reddit),meme_submissions_1504614.jpg
+EN_meme_submissions_1507073,Emotional Frustration,8,MemeMatch (Reddit),meme_submissions_1507073.jpg
+EN_meme_submissions_1508450,Current Events or Pop Culture,5,MemeMatch (Reddit),meme_submissions_1508450.jpg
+EN_meme_submissions_35607,Common Life Experience,8,MemeMatch (Reddit),meme_submissions_35607.jpg
+EN_meme_submissions_37093,Confusion or Disbelief,8,MemeMatch (Reddit),meme_submissions_37093.jpg
+EN_meme_submissions_37546,Celebrity Mockery,7,MemeMatch (Reddit),meme_submissions_37546.jpg
+EN_meme_submissions_40989,Wordplay or Pun,2,MemeMatch (Reddit),meme_submissions_40989.jpg
+EN_meme_submissions_41610,Sadness or Disappointment,8,MemeMatch (Reddit),meme_submissions_41610.jpg
+EN_meme_submissions_56120,Popular Meme Format,1,MemeMatch (Reddit),meme_submissions_56120.jpg
+EN_meme_submissions_56280,Absurd or Random Humor,7,MemeMatch (Reddit),meme_submissions_56280.jpg
+EN_meme_submissions_56465,Before and After Transformation,6,MemeMatch (Reddit),meme_submissions_56465.jpg
+EN_meme_submissions_56719,Before and After Transformation,9,MemeMatch (Reddit),meme_submissions_56719.jpg
+EN_meme_submissions_57749,Absurd or Random Humor,2,MemeMatch (Reddit),meme_submissions_57749.jpg
+EN_meme_submissions_58875,Political Satire,7,MemeMatch (Reddit),meme_submissions_58875.jpg
+EN_meme_submissions_66499,Absurd or Random Humor,6,MemeMatch (Reddit),meme_submissions_66499.jpg
+EN_meme_submissions_67126,Reaction or Reply Meme,10,MemeMatch (Reddit),meme_submissions_67126.jpg
+EN_meme_submissions_67681,Self-Deprecation,9,MemeMatch (Reddit),meme_submissions_67681.jpg
+EN_meme_submissions_68168,Holiday or Event Participation,9,MemeMatch (Reddit),meme_submissions_68168.jpg
+EN_meme_submissions_68254,Trolling or Baiting,2,MemeMatch (Reddit),meme_submissions_68254.jpg
+EN_meme_submissions_70503,Work or School Frustration,9,MemeMatch (Reddit),meme_submissions_70503.jpg
+EN_meme_submissions_71120,Before and After Transformation,8,MemeMatch (Reddit),meme_submissions_71120.jpg
+EN_meme_submissions_71325,Sadness or Disappointment,9,MemeMatch (Reddit),meme_submissions_71325.jpg
+EN_meme_submissions_72205,Political Satire,9,MemeMatch (Reddit),meme_submissions_72205.jpg
+EN_meme_submissions_73568,Self-Deprecation,7,MemeMatch (Reddit),meme_submissions_73568.jpg
